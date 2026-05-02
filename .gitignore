@@ -1,0 +1,8 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Large simulation data — keep small PNGs only
+samples/**/*.xml
+samples/**/*.csv
